@@ -1,46 +1,44 @@
 class Microwave {
 
-    static boolean isConnected;
-    static int currentPower = 1;
-    static int maxPower = 5;
-    static int minPower = 1;
-
-    static boolean onOrOff() {
-        if(isConnected==false){
-            isConnected=true;
-            System.out.println("The Microwave is turned ON...");
-        }else if(isConnected==true){
-            isConnected=false;
-            System.out.println("The Microwave is turned OFF...");
-        }
-        return isConnected;
+    static double getPrice() {
+        System.out.println("Retrieving microwave price...");
+        return 12000.00;
     }
 
-    static int increasePower() {
-        if(isConnected==true){
-            if(currentPower < maxPower){
-                currentPower = currentPower + 1;
-                System.out.println("The current power level is: " + currentPower);
-            }else{
-                System.out.println("Maximum power level reached...");
-            }
-        }else{
-            System.out.println("Microwave is OFF. Cannot increase power.");
-        }
-        return currentPower;
+    static String getBrand() {
+        System.out.println("Fetching microwave brand...");
+        return "Samsung";
     }
 
-    static int decreasePower() {
-        if(isConnected==true){
-            if(currentPower > minPower){
-                currentPower = currentPower - 1;
-                System.out.println("The current power level is: " + currentPower);
-            }else{
-                System.out.println("Minimum power level reached...");
-            }
-        }else{
-            System.out.println("Microwave is OFF. Cannot decrease power.");
-        }
-        return currentPower;
+    static double getRating() {
+        System.out.println("Checking microwave rating...");
+        return 4.2;
+    }
+
+    static int getReviews() {
+        System.out.println("Counting microwave reviews...");
+        return 3100;
+    }
+
+    static int getCapacity() {
+        System.out.println("Checking microwave capacity...");
+        return 28;
+    }
+
+    static boolean hasGrillMode() {
+        System.out.println("Verifying grill mode...");
+        return true;
+    }
+
+    static int getWarranty() {
+        System.out.println("Confirming warranty...");
+        return 1;
+    }
+
+    static String getColor() {
+        System.out.println("Fetching color...");
+        return "Black";
     }
 }
+
+

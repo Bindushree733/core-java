@@ -1,29 +1,22 @@
 class MicrowaveExecutor {
-    public static void main(String[] onOrOff) {
+    public static void main(String[] args) {
 
-        boolean ref = Microwave.onOrOff();
-        System.out.println("The Microwave connected is: " + ref);
+        double price = Microwave.getPrice();
+        String brand = Microwave.getBrand();
+        double rating = Microwave.getRating();
+        int reviews = Microwave.getReviews();
+        int capacity = Microwave.getCapacity();
+        boolean grill = Microwave.hasGrillMode();
+        int warranty = Microwave.getWarranty();
+        String color = Microwave.getColor();
 
-        int power;
-
-        power = Microwave.increasePower();
-        System.out.println("Power Level: " + power);
-        power = Microwave.increasePower();
-        System.out.println("Power Level: " + power);
-        power = Microwave.increasePower();
-        System.out.println("Power Level: " + power);
-        power = Microwave.increasePower();
-        System.out.println("Power Level: " + power);
-        power = Microwave.increasePower();
-        System.out.println("Power Level: " + power);
-        power = Microwave.increasePower();
-        System.out.println("Power Level: " + power);
-        power = Microwave.increasePower();
-        System.out.println("Power Level: " + power);
-        power = Microwave.increasePower();
-        System.out.println("Power Level: " + power);
-
-        boolean off = Microwave.onOrOff();
-        System.out.println("The Microwave connected is: " + off);
+        System.out.println("Price: " + price);
+        System.out.println("Brand: " + brand);
+        System.out.println("Rating: " + rating);
+        System.out.println("Reviews: " + reviews);
+        System.out.println("Capacity: " + capacity + " Litres");
+        System.out.println("Grill Mode: " + grill);
+        System.out.println("Warranty: " + warranty + " Year");
+        System.out.println("Color: " + color);
     }
 }

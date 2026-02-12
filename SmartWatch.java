@@ -1,16 +1,23 @@
-class SmartWatch{
+class SmartWatch {
 
-    static boolean isConnected;
+    static double getPrice() {
+        System.out.println("Fetching smartwatch price...");
+        return 2999.00;
+    }
 
-    static boolean onOrOff(){
-        if(isConnected==false){
-            isConnected=true;
-            System.out.println("the SmartWatch is Turned on...");
-        }else if (isConnected==true){
-            isConnected=false;
-            System.out.println("the SmartWatch is turned off...");
-        }
-        return isConnected;
+    static String getBrand() {
+        System.out.println("Fetching smartwatch brand...");
+        return "Noise";
+    }
+
+    static double getRating() {
+        System.out.println("Fetching smartwatch rating...");
+        return 4.3;
+    }
+
+    static int getReviews() {
+        System.out.println("Fetching smartwatch reviews...");
+        return 15432;
     }
 }
 

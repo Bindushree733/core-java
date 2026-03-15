@@ -1,0 +1,4 @@
+class Day{
+	String day;
+}
+

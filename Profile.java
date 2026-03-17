@@ -1,23 +1,37 @@
-class Profile{
+class Profile {
 
-	int profileId;
-	String userName;
-	String designation;
-	String company;
-	int connections;
-	String skills;
-	String location;
-	boolean verified;
+    int profileId;
+    String userName;
+    String designation;
+    String company;
+    int connections;
+    String skills;
+    String location;
+    boolean verified;
 
-	public void getProfileDetails(){
+    Profile(int profileId, String userName, String designation,
+            String company, int connections, String skills,
+            String location, boolean verified) {
 
-		System.out.println("Profile Id: "+this.profileId);
-		System.out.println("User Name: "+this.userName);
-		System.out.println("Designation: "+this.designation);
-		System.out.println("Company: "+this.company);
-		System.out.println("Connections: "+this.connections);
-		System.out.println("Skills: "+this.skills);
-		System.out.println("Location: "+this.location);
-		System.out.println("Verified: "+this.verified);
-	}
+        this.profileId = profileId;
+        this.userName = userName;
+        this.designation = designation;
+        this.company = company;
+        this.connections = connections;
+        this.skills = skills;
+        this.location = location;
+        this.verified = verified;
+    }
+
+    public void getProfileDetails() {
+
+        System.out.println("Profile Id: " + profileId);
+        System.out.println("User Name: " + userName);
+        System.out.println("Designation: " + designation);
+        System.out.println("Company: " + company);
+        System.out.println("Connections: " + connections);
+        System.out.println("Skills: " + skills);
+        System.out.println("Location: " + location);
+        System.out.println("Verified: " + verified);
+    }
 }

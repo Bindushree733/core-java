@@ -1,29 +1,44 @@
-class LensKart{
+class LensKart {
 
-	int lensKartId;
-	String storeName;
-	String location;
-	int branches;
-	String founder;
-	String serviceType;
-	double revenue;
-	int rating;
+    int lensKartId;
+    String storeName;
+    String location;
+    int branches;
+    String founder;
+    String serviceType;
+    double revenue;
+    int rating;
 
-	Frame frame;
+    Frame frame;
 
-	public void getFrameDetails(){
+    LensKart(int lensKartId, String storeName, String location,
+             int branches, String founder, String serviceType,
+             double revenue, int rating, Frame frame) {
 
-		System.out.println("LensKart Id: "+this.lensKartId);
-		System.out.println("Store Name: "+this.storeName);
-		System.out.println("Location: "+this.location);
-		System.out.println("Branches: "+this.branches);
-		System.out.println("Founder: "+this.founder);
-		System.out.println("Service Type: "+this.serviceType);
-		System.out.println("Revenue: "+this.revenue);
-		System.out.println("Rating: "+this.rating);
+        this.lensKartId = lensKartId;
+        this.storeName = storeName;
+        this.location = location;
+        this.branches = branches;
+        this.founder = founder;
+        this.serviceType = serviceType;
+        this.revenue = revenue;
+        this.rating = rating;
+        this.frame = frame;
+    }
 
-		this.frame.getFrameDetails();
+    public void getFrameDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("LensKart Id: " + lensKartId);
+        System.out.println("Store Name: " + storeName);
+        System.out.println("Location: " + location);
+        System.out.println("Branches: " + branches);
+        System.out.println("Founder: " + founder);
+        System.out.println("Service Type: " + serviceType);
+        System.out.println("Revenue: " + revenue);
+        System.out.println("Rating: " + rating);
+
+        frame.getFrameDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

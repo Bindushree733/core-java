@@ -1,23 +1,37 @@
-class Service{
+class Service {
 
-	int serviceId;
-	String serviceName;
-	String category;
-	double price;
-	int durationMinutes;
-	String stylistName;
-	boolean appointmentRequired;
-	String description;
+    int serviceId;
+    String serviceName;
+    String category;
+    double price;
+    int durationMinutes;
+    String stylistName;
+    boolean appointmentRequired;
+    String description;
 
-	public void getServiceDetails(){
+    Service(int serviceId, String serviceName, String category,
+            double price, int durationMinutes, String stylistName,
+            boolean appointmentRequired, String description) {
 
-		System.out.println("Service Id: "+this.serviceId);
-		System.out.println("Service Name: "+this.serviceName);
-		System.out.println("Category: "+this.category);
-		System.out.println("Price: "+this.price);
-		System.out.println("Duration Minutes: "+this.durationMinutes);
-		System.out.println("Stylist Name: "+this.stylistName);
-		System.out.println("Appointment Required: "+this.appointmentRequired);
-		System.out.println("Description: "+this.description);
-	}
+        this.serviceId = serviceId;
+        this.serviceName = serviceName;
+        this.category = category;
+        this.price = price;
+        this.durationMinutes = durationMinutes;
+        this.stylistName = stylistName;
+        this.appointmentRequired = appointmentRequired;
+        this.description = description;
+    }
+
+    public void getServiceDetails() {
+
+        System.out.println("Service Id: " + serviceId);
+        System.out.println("Service Name: " + serviceName);
+        System.out.println("Category: " + category);
+        System.out.println("Price: " + price);
+        System.out.println("Duration Minutes: " + durationMinutes);
+        System.out.println("Stylist Name: " + stylistName);
+        System.out.println("Appointment Required: " + appointmentRequired);
+        System.out.println("Description: " + description);
+    }
 }

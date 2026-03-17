@@ -1,25 +1,37 @@
-class Mall{
+class Mall {
 
-	int mallId;
-	String mallName;
-	String mallLocation;
-	int floors;
-	String ownerName;
-	double revenue;
+    int mallId;
+    String mallName;
+    String mallLocation;
+    int floors;
+    String ownerName;
+    double revenue;
 
-	Shop shop;
+    Shop shop;
 
-	public void getShopDetails(){
+    Mall(int mallId, String mallName, String mallLocation,
+         int floors, String ownerName, double revenue, Shop shop) {
 
-		System.out.println("The mall id is "+this.mallId);
-		System.out.println("The mall name is "+this.mallName);
-		System.out.println("The mall location is "+this.mallLocation);
-		System.out.println("The mall floors are "+this.floors);
-		System.out.println("The mall owner is "+this.ownerName);
-		System.out.println("The mall revenue is "+this.revenue);
+        this.mallId = mallId;
+        this.mallName = mallName;
+        this.mallLocation = mallLocation;
+        this.floors = floors;
+        this.ownerName = ownerName;
+        this.revenue = revenue;
+        this.shop = shop;
+    }
 
-		this.shop.getShopDetails();
+    public void getShopDetails() {
 
-		System.out.println("----------------------------------------");
-	}
+        System.out.println("The mall id is " + mallId);
+        System.out.println("The mall name is " + mallName);
+        System.out.println("The mall location is " + mallLocation);
+        System.out.println("The mall floors are " + floors);
+        System.out.println("The mall owner is " + ownerName);
+        System.out.println("The mall revenue is " + revenue);
+
+        shop.getShopDetails();
+
+        System.out.println("----------------------------------------");
+    }
 }

@@ -1,29 +1,44 @@
-class Ipl{
+class Ipl {
 
-	int iplId;
-	String teamName;
-	String homeGround;
-	int trophies;
-	String captain;
-	String coach;
-	double teamValue;
-	int ranking;
+    int iplId;
+    String teamName;
+    String homeGround;
+    int trophies;
+    String captain;
+    String coach;
+    double teamValue;
+    int ranking;
 
-	Player player;
+    Player player;
 
-	public void getPlayerDetails(){
+    Ipl(int iplId, String teamName, String homeGround,
+        int trophies, String captain, String coach,
+        double teamValue, int ranking, Player player) {
 
-		System.out.println("IPL Id: "+this.iplId);
-		System.out.println("Team Name: "+this.teamName);
-		System.out.println("Home Ground: "+this.homeGround);
-		System.out.println("Trophies: "+this.trophies);
-		System.out.println("Captain: "+this.captain);
-		System.out.println("Coach: "+this.coach);
-		System.out.println("Team Value: "+this.teamValue);
-		System.out.println("Ranking: "+this.ranking);
+        this.iplId = iplId;
+        this.teamName = teamName;
+        this.homeGround = homeGround;
+        this.trophies = trophies;
+        this.captain = captain;
+        this.coach = coach;
+        this.teamValue = teamValue;
+        this.ranking = ranking;
+        this.player = player;
+    }
 
-		this.player.getPlayerDetails();
+    public void getPlayerDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("IPL Id: " + iplId);
+        System.out.println("Team Name: " + teamName);
+        System.out.println("Home Ground: " + homeGround);
+        System.out.println("Trophies: " + trophies);
+        System.out.println("Captain: " + captain);
+        System.out.println("Coach: " + coach);
+        System.out.println("Team Value: " + teamValue);
+        System.out.println("Ranking: " + ranking);
+
+        player.getPlayerDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

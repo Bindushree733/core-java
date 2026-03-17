@@ -1,23 +1,37 @@
-class Earth{
+class Earth {
 
-	int earthId;
-	String planetName;
-	double radius;
-	double mass;
-	String atmosphere;
-	int continents;
-	double gravity;
-	boolean lifeExists;
+    int earthId;
+    String planetName;
+    double radius;
+    double mass;
+    String atmosphere;
+    int continents;
+    double gravity;
+    boolean lifeExists;
 
-	public void getEarthDetails(){
+    Earth(int earthId, String planetName, double radius,
+          double mass, String atmosphere,
+          int continents, double gravity, boolean lifeExists) {
 
-		System.out.println("Earth Id: "+this.earthId);
-		System.out.println("Planet Name: "+this.planetName);
-		System.out.println("Radius: "+this.radius);
-		System.out.println("Mass: "+this.mass);
-		System.out.println("Atmosphere: "+this.atmosphere);
-		System.out.println("Continents: "+this.continents);
-		System.out.println("Gravity: "+this.gravity);
-		System.out.println("Life Exists: "+this.lifeExists);
-	}
+        this.earthId = earthId;
+        this.planetName = planetName;
+        this.radius = radius;
+        this.mass = mass;
+        this.atmosphere = atmosphere;
+        this.continents = continents;
+        this.gravity = gravity;
+        this.lifeExists = lifeExists;
+    }
+
+    public void getEarthDetails() {
+
+        System.out.println("Earth Id: " + earthId);
+        System.out.println("Planet Name: " + planetName);
+        System.out.println("Radius: " + radius);
+        System.out.println("Mass: " + mass);
+        System.out.println("Atmosphere: " + atmosphere);
+        System.out.println("Continents: " + continents);
+        System.out.println("Gravity: " + gravity);
+        System.out.println("Life Exists: " + lifeExists);
+    }
 }

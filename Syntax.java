@@ -1,23 +1,38 @@
-class Syntax{
+class Syntax {
 
-	int syntaxId;
-	String statementType;
-	String example;
-	String keyword;
-	boolean caseSensitive;
-	String dataTypeExample;
-	String loopExample;
-	String conditionExample;
+    int syntaxId;
+    String statementType;
+    String example;
+    String keyword;
+    boolean caseSensitive;
+    String dataTypeExample;
+    String loopExample;
+    String conditionExample;
 
-	public void getSyntaxDetails(){
+    Syntax(int syntaxId, String statementType, String example,
+           String keyword, boolean caseSensitive,
+           String dataTypeExample, String loopExample,
+           String conditionExample) {
 
-		System.out.println("Syntax Id: "+this.syntaxId);
-		System.out.println("Statement Type: "+this.statementType);
-		System.out.println("Example: "+this.example);
-		System.out.println("Keyword: "+this.keyword);
-		System.out.println("Case Sensitive: "+this.caseSensitive);
-		System.out.println("DataType Example: "+this.dataTypeExample);
-		System.out.println("Loop Example: "+this.loopExample);
-		System.out.println("Condition Example: "+this.conditionExample);
-	}
+        this.syntaxId = syntaxId;
+        this.statementType = statementType;
+        this.example = example;
+        this.keyword = keyword;
+        this.caseSensitive = caseSensitive;
+        this.dataTypeExample = dataTypeExample;
+        this.loopExample = loopExample;
+        this.conditionExample = conditionExample;
+    }
+
+    public void getSyntaxDetails() {
+
+        System.out.println("Syntax Id: " + syntaxId);
+        System.out.println("Statement Type: " + statementType);
+        System.out.println("Example: " + example);
+        System.out.println("Keyword: " + keyword);
+        System.out.println("Case Sensitive: " + caseSensitive);
+        System.out.println("DataType Example: " + dataTypeExample);
+        System.out.println("Loop Example: " + loopExample);
+        System.out.println("Condition Example: " + conditionExample);
+    }
 }

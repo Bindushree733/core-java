@@ -1,29 +1,45 @@
-class ProductionHouse{
+class ProductionHouse {
 
-	int houseId;
-	String houseName;
-	String location;
-	int establishedYear;
-	String founder;
-	int totalMovies;
-	double revenue;
-	int rating;
+    int houseId;
+    String houseName;
+    String location;
+    int establishedYear;
+    String founder;
+    int totalMovies;
+    double revenue;
+    int rating;
 
-	Movie movie;
+    Movie movie;
 
-	public void getMovieDetails(){
+    ProductionHouse(int houseId, String houseName, String location,
+                    int establishedYear, String founder,
+                    int totalMovies, double revenue,
+                    int rating, Movie movie) {
 
-		System.out.println("ProductionHouse Id: "+this.houseId);
-		System.out.println("ProductionHouse Name: "+this.houseName);
-		System.out.println("Location: "+this.location);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Founder: "+this.founder);
-		System.out.println("Total Movies: "+this.totalMovies);
-		System.out.println("Revenue: "+this.revenue);
-		System.out.println("Rating: "+this.rating);
+        this.houseId = houseId;
+        this.houseName = houseName;
+        this.location = location;
+        this.establishedYear = establishedYear;
+        this.founder = founder;
+        this.totalMovies = totalMovies;
+        this.revenue = revenue;
+        this.rating = rating;
+        this.movie = movie;
+    }
 
-		this.movie.getMovieDetails();
+    public void getMovieDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("ProductionHouse Id: " + houseId);
+        System.out.println("ProductionHouse Name: " + houseName);
+        System.out.println("Location: " + location);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Founder: " + founder);
+        System.out.println("Total Movies: " + totalMovies);
+        System.out.println("Revenue: " + revenue);
+        System.out.println("Rating: " + rating);
+
+        movie.getMovieDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

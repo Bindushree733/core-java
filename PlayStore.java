@@ -1,29 +1,44 @@
-class PlayStore{
+class PlayStore {
 
-	int playStoreId;
-	String storeName;
-	String developer;
-	int totalApps;
-	String owner;
-	String platform;
-	double revenue;
-	int rating;
+    int playStoreId;
+    String storeName;
+    String developer;
+    int totalApps;
+    String owner;
+    String platform;
+    double revenue;
+    int rating;
 
-	Application application;
+    Application application;
 
-	public void getApplicationDetails(){
+    PlayStore(int playStoreId, String storeName, String developer,
+              int totalApps, String owner, String platform,
+              double revenue, int rating, Application application) {
 
-		System.out.println("PlayStore Id: "+this.playStoreId);
-		System.out.println("Store Name: "+this.storeName);
-		System.out.println("Developer: "+this.developer);
-		System.out.println("Total Apps: "+this.totalApps);
-		System.out.println("Owner: "+this.owner);
-		System.out.println("Platform: "+this.platform);
-		System.out.println("Revenue: "+this.revenue);
-		System.out.println("Rating: "+this.rating);
+        this.playStoreId = playStoreId;
+        this.storeName = storeName;
+        this.developer = developer;
+        this.totalApps = totalApps;
+        this.owner = owner;
+        this.platform = platform;
+        this.revenue = revenue;
+        this.rating = rating;
+        this.application = application;
+    }
 
-		this.application.getApplicationDetails();
+    public void getApplicationDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("PlayStore Id: " + playStoreId);
+        System.out.println("Store Name: " + storeName);
+        System.out.println("Developer: " + developer);
+        System.out.println("Total Apps: " + totalApps);
+        System.out.println("Owner: " + owner);
+        System.out.println("Platform: " + platform);
+        System.out.println("Revenue: " + revenue);
+        System.out.println("Rating: " + rating);
+
+        application.getApplicationDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

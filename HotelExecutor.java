@@ -1,11 +1,12 @@
 class HotelExecutor{
 	public static void main(String[] args){
-		Hotel hotel=new Hotel();
+		Floor floor=new Floor();
+		Hotel hotel=new Hotel(1,"taj",floor);
 		hotel.hotelId=1;
 		hotel.hotelName="taj";
 		
 		
-		Floor floor=new Floor();
+		
 		floor.floorId=101;
 		hotel.floor=floor;
 		

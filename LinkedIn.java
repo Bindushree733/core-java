@@ -1,29 +1,45 @@
-class LinkedIn{
+class LinkedIn {
 
-	int linkedInId;
-	String platformName;
-	String founder;
-	int establishedYear;
-	String headquarters;
-	int totalUsers;
-	String ceo;
-	int rating;
+    int linkedInId;
+    String platformName;
+    String founder;
+    int establishedYear;
+    String headquarters;
+    int totalUsers;
+    String ceo;
+    int rating;
 
-	Profile profile;
+    Profile profile;
 
-	public void getProfileDetails(){
+    LinkedIn(int linkedInId, String platformName, String founder,
+             int establishedYear, String headquarters,
+             int totalUsers, String ceo,
+             int rating, Profile profile) {
 
-		System.out.println("LinkedIn Id: "+this.linkedInId);
-		System.out.println("Platform Name: "+this.platformName);
-		System.out.println("Founder: "+this.founder);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Headquarters: "+this.headquarters);
-		System.out.println("Total Users: "+this.totalUsers);
-		System.out.println("CEO: "+this.ceo);
-		System.out.println("Rating: "+this.rating);
+        this.linkedInId = linkedInId;
+        this.platformName = platformName;
+        this.founder = founder;
+        this.establishedYear = establishedYear;
+        this.headquarters = headquarters;
+        this.totalUsers = totalUsers;
+        this.ceo = ceo;
+        this.rating = rating;
+        this.profile = profile;
+    }
 
-		this.profile.getProfileDetails();
+    public void getProfileDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("LinkedIn Id: " + linkedInId);
+        System.out.println("Platform Name: " + platformName);
+        System.out.println("Founder: " + founder);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Headquarters: " + headquarters);
+        System.out.println("Total Users: " + totalUsers);
+        System.out.println("CEO: " + ceo);
+        System.out.println("Rating: " + rating);
+
+        profile.getProfileDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

@@ -1,29 +1,44 @@
-class Government{
+class Government {
 
-	int governmentId;
-	String country;
-	String leader;
-	String party;
-	int establishedYear;
-	String capital;
-	int totalStates;
-	int rating;
+    int governmentId;
+    String country;
+    String leader;
+    String party;
+    int establishedYear;
+    String capital;
+    int totalStates;
+    int rating;
 
-	Policy policy;
+    Policy policy;
 
-	public void getPolicyDetails(){
+    Government(int governmentId, String country, String leader,
+               String party, int establishedYear, String capital,
+               int totalStates, int rating, Policy policy) {
 
-		System.out.println("Government Id: "+this.governmentId);
-		System.out.println("Country: "+this.country);
-		System.out.println("Leader: "+this.leader);
-		System.out.println("Party: "+this.party);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Capital: "+this.capital);
-		System.out.println("Total States: "+this.totalStates);
-		System.out.println("Rating: "+this.rating);
+        this.governmentId = governmentId;
+        this.country = country;
+        this.leader = leader;
+        this.party = party;
+        this.establishedYear = establishedYear;
+        this.capital = capital;
+        this.totalStates = totalStates;
+        this.rating = rating;
+        this.policy = policy;
+    }
 
-		this.policy.getPolicyDetails();
+    public void getPolicyDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("Government Id: " + governmentId);
+        System.out.println("Country: " + country);
+        System.out.println("Leader: " + leader);
+        System.out.println("Party: " + party);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Capital: " + capital);
+        System.out.println("Total States: " + totalStates);
+        System.out.println("Rating: " + rating);
+
+        policy.getPolicyDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

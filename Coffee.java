@@ -1,23 +1,36 @@
-class Coffee{
+class Coffee {
 
-	int coffeeId;
-	String coffeeName;
-	String type;
-	double price;
-	String size;
-	String ingredients;
-	boolean hot;
-	String speciality;
+    int coffeeId;
+    String coffeeName;
+    String type;
+    double price;
+    String size;
+    String ingredients;
+    boolean hot;
+    String speciality;
 
-	public void getCoffeeDetails(){
+    Coffee(int coffeeId, String coffeeName, String type, double price,
+           String size, String ingredients, boolean hot, String speciality) {
 
-		System.out.println("Coffee Id: "+this.coffeeId);
-		System.out.println("Coffee Name: "+this.coffeeName);
-		System.out.println("Type: "+this.type);
-		System.out.println("Price: "+this.price);
-		System.out.println("Size: "+this.size);
-		System.out.println("Ingredients: "+this.ingredients);
-		System.out.println("Hot: "+this.hot);
-		System.out.println("Speciality: "+this.speciality);
-	}
+        this.coffeeId = coffeeId;
+        this.coffeeName = coffeeName;
+        this.type = type;
+        this.price = price;
+        this.size = size;
+        this.ingredients = ingredients;
+        this.hot = hot;
+        this.speciality = speciality;
+    }
+
+    public void getCoffeeDetails() {
+
+        System.out.println("Coffee Id: " + coffeeId);
+        System.out.println("Coffee Name: " + coffeeName);
+        System.out.println("Type: " + type);
+        System.out.println("Price: " + price);
+        System.out.println("Size: " + size);
+        System.out.println("Ingredients: " + ingredients);
+        System.out.println("Hot: " + hot);
+        System.out.println("Speciality: " + speciality);
+    }
 }

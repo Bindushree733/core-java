@@ -1,29 +1,44 @@
-class VVPuram{
+class VVPuram {
 
-	int areaId;
-	String areaName;
-	String city;
-	String famousFor;
-	int totalStalls;
-	String openingTime;
-	String closingTime;
-	int rating;
+    int areaId;
+    String areaName;
+    String city;
+    String famousFor;
+    int totalStalls;
+    String openingTime;
+    String closingTime;
+    int rating;
 
-	FoodStreet foodStreet;
+    FoodStreet foodStreet;
 
-	public void getFoodStreetDetails(){
+    VVPuram(int areaId, String areaName, String city, String famousFor,
+            int totalStalls, String openingTime, String closingTime,
+            int rating, FoodStreet foodStreet) {
 
-		System.out.println("Area Id: "+this.areaId);
-		System.out.println("Area Name: "+this.areaName);
-		System.out.println("City: "+this.city);
-		System.out.println("Famous For: "+this.famousFor);
-		System.out.println("Total Stalls: "+this.totalStalls);
-		System.out.println("Opening Time: "+this.openingTime);
-		System.out.println("Closing Time: "+this.closingTime);
-		System.out.println("Rating: "+this.rating);
+        this.areaId = areaId;
+        this.areaName = areaName;
+        this.city = city;
+        this.famousFor = famousFor;
+        this.totalStalls = totalStalls;
+        this.openingTime = openingTime;
+        this.closingTime = closingTime;
+        this.rating = rating;
+        this.foodStreet = foodStreet;
+    }
 
-		this.foodStreet.getFoodStreetDetails();
+    public void getFoodStreetDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("Area Id: " + areaId);
+        System.out.println("Area Name: " + areaName);
+        System.out.println("City: " + city);
+        System.out.println("Famous For: " + famousFor);
+        System.out.println("Total Stalls: " + totalStalls);
+        System.out.println("Opening Time: " + openingTime);
+        System.out.println("Closing Time: " + closingTime);
+        System.out.println("Rating: " + rating);
+
+        foodStreet.getFoodStreetDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

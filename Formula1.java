@@ -1,25 +1,37 @@
-class Formula1{
+class Formula1 {
 
-	int raceId;
-	String raceName;
-	String location;
-	int laps;
-	String sponsor;
-	double prizeMoney;
+    int raceId;
+    String raceName;
+    String location;
+    int laps;
+    String sponsor;
+    double prizeMoney;
 
-	Franchise franchise;
+    Franchise franchise;
 
-	public void getFranchiseDetails(){
+    Formula1(int raceId, String raceName, String location,
+             int laps, String sponsor, double prizeMoney, Franchise franchise) {
 
-		System.out.println("The race id is "+this.raceId);
-		System.out.println("The race name is "+this.raceName);
-		System.out.println("The race location is "+this.location);
-		System.out.println("The race laps are "+this.laps);
-		System.out.println("The race sponsor is "+this.sponsor);
-		System.out.println("The prize money is "+this.prizeMoney);
+        this.raceId = raceId;
+        this.raceName = raceName;
+        this.location = location;
+        this.laps = laps;
+        this.sponsor = sponsor;
+        this.prizeMoney = prizeMoney;
+        this.franchise = franchise;
+    }
 
-		this.franchise.getFranchiseDetails();
+    public void getFranchiseDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("The race id is " + raceId);
+        System.out.println("The race name is " + raceName);
+        System.out.println("The race location is " + location);
+        System.out.println("The race laps are " + laps);
+        System.out.println("The race sponsor is " + sponsor);
+        System.out.println("The prize money is " + prizeMoney);
+
+        franchise.getFranchiseDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

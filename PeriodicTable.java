@@ -1,29 +1,45 @@
-class PeriodicTable{
+class PeriodicTable {
 
-	int tableId;
-	String tableName;
-	String scientist;
-	int totalElements;
-	String discoveredYear;
-	String category;
-	double atomicScale;
-	int version;
+    int tableId;
+    String tableName;
+    String scientist;
+    int totalElements;
+    String discoveredYear;
+    String category;
+    double atomicScale;
+    int version;
 
-	Element element;
+    Element element;
 
-	public void getElementDetails(){
+    PeriodicTable(int tableId, String tableName, String scientist,
+                  int totalElements, String discoveredYear,
+                  String category, double atomicScale,
+                  int version, Element element) {
 
-		System.out.println("Table Id: "+this.tableId);
-		System.out.println("Table Name: "+this.tableName);
-		System.out.println("Scientist: "+this.scientist);
-		System.out.println("Total Elements: "+this.totalElements);
-		System.out.println("Discovered Year: "+this.discoveredYear);
-		System.out.println("Category: "+this.category);
-		System.out.println("Atomic Scale: "+this.atomicScale);
-		System.out.println("Version: "+this.version);
+        this.tableId = tableId;
+        this.tableName = tableName;
+        this.scientist = scientist;
+        this.totalElements = totalElements;
+        this.discoveredYear = discoveredYear;
+        this.category = category;
+        this.atomicScale = atomicScale;
+        this.version = version;
+        this.element = element;
+    }
 
-		this.element.getElementDetails();
+    public void getElementDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("Table Id: " + tableId);
+        System.out.println("Table Name: " + tableName);
+        System.out.println("Scientist: " + scientist);
+        System.out.println("Total Elements: " + totalElements);
+        System.out.println("Discovered Year: " + discoveredYear);
+        System.out.println("Category: " + category);
+        System.out.println("Atomic Scale: " + atomicScale);
+        System.out.println("Version: " + version);
+
+        element.getElementDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

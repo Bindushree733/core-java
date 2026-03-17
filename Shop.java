@@ -1,20 +1,30 @@
-class Shop{
+class Shop {
 
-	int shopId;
-	String shopName;
-	String category;
-	String brand;
-	int employees;
-	double profit;
+    int shopId;
+    String shopName;
+    String category;
+    String brand;
+    int employees;
+    double profit;
 
-	public void getShopDetails(){
+    Shop(int shopId, String shopName, String category,
+         String brand, int employees, double profit) {
 
-		System.out.println("The shop id is "+this.shopId);
-		System.out.println("The shop name is "+this.shopName);
-		System.out.println("The shop category is "+this.category);
-		System.out.println("The shop brand is "+this.brand);
-		System.out.println("The shop employees are "+this.employees);
-		System.out.println("The shop profit is "+this.profit);
+        this.shopId = shopId;
+        this.shopName = shopName;
+        this.category = category;
+        this.brand = brand;
+        this.employees = employees;
+        this.profit = profit;
+    }
 
-	}
+    public void getShopDetails() {
+
+        System.out.println("The shop id is " + shopId);
+        System.out.println("The shop name is " + shopName);
+        System.out.println("The shop category is " + category);
+        System.out.println("The shop brand is " + brand);
+        System.out.println("The shop employees are " + employees);
+        System.out.println("The shop profit is " + profit);
+    }
 }

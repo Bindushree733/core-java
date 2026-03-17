@@ -1,29 +1,44 @@
-class Salon{
+class Salon {
 
-	int salonId;
-	String salonName;
-	String location;
-	String ownerName;
-	int establishedYear;
-	int totalStaff;
-	String openingTime;
-	int rating;
+    int salonId;
+    String salonName;
+    String location;
+    String ownerName;
+    int establishedYear;
+    int totalStaff;
+    String openingTime;
+    int rating;
 
-	Service service;
+    Service service;
 
-	public void getServiceDetails(){
+    Salon(int salonId, String salonName, String location,
+          String ownerName, int establishedYear, int totalStaff,
+          String openingTime, int rating, Service service) {
 
-		System.out.println("Salon Id: "+this.salonId);
-		System.out.println("Salon Name: "+this.salonName);
-		System.out.println("Location: "+this.location);
-		System.out.println("Owner Name: "+this.ownerName);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Total Staff: "+this.totalStaff);
-		System.out.println("Opening Time: "+this.openingTime);
-		System.out.println("Rating: "+this.rating);
+        this.salonId = salonId;
+        this.salonName = salonName;
+        this.location = location;
+        this.ownerName = ownerName;
+        this.establishedYear = establishedYear;
+        this.totalStaff = totalStaff;
+        this.openingTime = openingTime;
+        this.rating = rating;
+        this.service = service;
+    }
 
-		this.service.getServiceDetails();
+    public void getServiceDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("Salon Id: " + salonId);
+        System.out.println("Salon Name: " + salonName);
+        System.out.println("Location: " + location);
+        System.out.println("Owner Name: " + ownerName);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Total Staff: " + totalStaff);
+        System.out.println("Opening Time: " + openingTime);
+        System.out.println("Rating: " + rating);
+
+        service.getServiceDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

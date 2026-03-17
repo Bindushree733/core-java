@@ -1,23 +1,37 @@
-class MusicInstrument{
+class MusicInstrument {
 
-	int instrumentId;
-	String instrumentName;
-	String type;
-	String material;
-	String originCountry;
-	int weight;
-	double price;
-	boolean electric;
+    int instrumentId;
+    String instrumentName;
+    String type;
+    String material;
+    String originCountry;
+    int weight;
+    double price;
+    boolean electric;
 
-	public void getMusicInstrumentDetails(){
+    MusicInstrument(int instrumentId, String instrumentName, String type,
+                    String material, String originCountry, int weight,
+                    double price, boolean electric) {
 
-		System.out.println("Instrument Id: "+this.instrumentId);
-		System.out.println("Instrument Name: "+this.instrumentName);
-		System.out.println("Type: "+this.type);
-		System.out.println("Material: "+this.material);
-		System.out.println("Origin Country: "+this.originCountry);
-		System.out.println("Weight: "+this.weight);
-		System.out.println("Price: "+this.price);
-		System.out.println("Electric: "+this.electric);
-	}
+        this.instrumentId = instrumentId;
+        this.instrumentName = instrumentName;
+        this.type = type;
+        this.material = material;
+        this.originCountry = originCountry;
+        this.weight = weight;
+        this.price = price;
+        this.electric = electric;
+    }
+
+    public void getMusicInstrumentDetails() {
+
+        System.out.println("Instrument Id: " + instrumentId);
+        System.out.println("Instrument Name: " + instrumentName);
+        System.out.println("Type: " + type);
+        System.out.println("Material: " + material);
+        System.out.println("Origin Country: " + originCountry);
+        System.out.println("Weight: " + weight);
+        System.out.println("Price: " + price);
+        System.out.println("Electric: " + electric);
+    }
 }

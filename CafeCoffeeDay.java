@@ -1,29 +1,44 @@
-class CafeCoffeeDay{
+class CafeCoffeeDay {
 
-	int cafeId;
-	String cafeName;
-	String location;
-	String founder;
-	int establishedYear;
-	int totalBranches;
-	String headquarters;
-	int rating;
+    int cafeId;
+    String cafeName;
+    String location;
+    String founder;
+    int establishedYear;
+    int totalBranches;
+    String headquarters;
+    int rating;
 
-	Coffee coffee;
+    Coffee coffee;
 
-	public void getCoffeeDetails(){
+    CafeCoffeeDay(int cafeId, String cafeName, String location,
+                  String founder, int establishedYear, int totalBranches,
+                  String headquarters, int rating, Coffee coffee) {
 
-		System.out.println("Cafe Id: "+this.cafeId);
-		System.out.println("Cafe Name: "+this.cafeName);
-		System.out.println("Location: "+this.location);
-		System.out.println("Founder: "+this.founder);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Total Branches: "+this.totalBranches);
-		System.out.println("Headquarters: "+this.headquarters);
-		System.out.println("Rating: "+this.rating);
+        this.cafeId = cafeId;
+        this.cafeName = cafeName;
+        this.location = location;
+        this.founder = founder;
+        this.establishedYear = establishedYear;
+        this.totalBranches = totalBranches;
+        this.headquarters = headquarters;
+        this.rating = rating;
+        this.coffee = coffee;
+    }
 
-		this.coffee.getCoffeeDetails();
+    public void getCoffeeDetails() {
 
-		System.out.println("--------------------------------------");
-	}
+        System.out.println("Cafe Id: " + cafeId);
+        System.out.println("Cafe Name: " + cafeName);
+        System.out.println("Location: " + location);
+        System.out.println("Founder: " + founder);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Total Branches: " + totalBranches);
+        System.out.println("Headquarters: " + headquarters);
+        System.out.println("Rating: " + rating);
+
+        coffee.getCoffeeDetails();
+
+        System.out.println("--------------------------------------");
+    }
 }

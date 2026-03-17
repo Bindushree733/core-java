@@ -1,29 +1,45 @@
-class Company{
+class Company {
 
-	int companyId;
-	String companyName;
-	String location;
-	int establishedYear;
-	String founder;
-	int employees;
-	double revenue;
-	int rating;
+    int companyId;
+    String companyName;
+    String location;
+    int establishedYear;
+    String founder;
+    int employees;
+    double revenue;
+    int rating;
 
-	Project project;
+    Project project;
 
-	public void getProjectDetails(){
+    Company(int companyId, String companyName, String location,
+            int establishedYear, String founder,
+            int employees, double revenue,
+            int rating, Project project) {
 
-		System.out.println("Company Id: "+this.companyId);
-		System.out.println("Company Name: "+this.companyName);
-		System.out.println("Location: "+this.location);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Founder: "+this.founder);
-		System.out.println("Employees: "+this.employees);
-		System.out.println("Revenue: "+this.revenue);
-		System.out.println("Rating: "+this.rating);
+        this.companyId = companyId;
+        this.companyName = companyName;
+        this.location = location;
+        this.establishedYear = establishedYear;
+        this.founder = founder;
+        this.employees = employees;
+        this.revenue = revenue;
+        this.rating = rating;
+        this.project = project;
+    }
 
-		this.project.getProjectDetails();
+    public void getProjectDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("Company Id: " + companyId);
+        System.out.println("Company Name: " + companyName);
+        System.out.println("Location: " + location);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Founder: " + founder);
+        System.out.println("Employees: " + employees);
+        System.out.println("Revenue: " + revenue);
+        System.out.println("Rating: " + rating);
+
+        project.getProjectDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

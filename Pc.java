@@ -1,29 +1,43 @@
-class Pc{
+class Pc {
 
-	int pcId;
-	String brand;
-	String processor;
-	int ram;
-	int storage;
-	String os;
-	double price;
-	String type;
+    int pcId;
+    String brand;
+    String processor;
+    int ram;
+    int storage;
+    String os;
+    double price;
+    String type;
 
-	Hardware hardware;
+    Hardware hardware;
 
-	public void getHardwareDetails(){
+    Pc(int pcId, String brand, String processor, int ram, int storage,
+       String os, double price, String type, Hardware hardware) {
 
-		System.out.println("Pc Id: "+this.pcId);
-		System.out.println("Brand: "+this.brand);
-		System.out.println("Processor: "+this.processor);
-		System.out.println("Ram: "+this.ram);
-		System.out.println("Storage: "+this.storage);
-		System.out.println("Operating System: "+this.os);
-		System.out.println("Price: "+this.price);
-		System.out.println("Type: "+this.type);
+        this.pcId = pcId;
+        this.brand = brand;
+        this.processor = processor;
+        this.ram = ram;
+        this.storage = storage;
+        this.os = os;
+        this.price = price;
+        this.type = type;
+        this.hardware = hardware;
+    }
 
-		this.hardware.getHardwareDetails();
+    public void getHardwareDetails() {
 
-		System.out.println("---------------------------------------");
-	}
+        System.out.println("Pc Id: " + pcId);
+        System.out.println("Brand: " + brand);
+        System.out.println("Processor: " + processor);
+        System.out.println("Ram: " + ram);
+        System.out.println("Storage: " + storage);
+        System.out.println("Operating System: " + os);
+        System.out.println("Price: " + price);
+        System.out.println("Type: " + type);
+
+        hardware.getHardwareDetails();
+
+        System.out.println("---------------------------------------");
+    }
 }

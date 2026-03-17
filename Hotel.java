@@ -2,7 +2,13 @@ class Hotel{
 	int hotelId;
 	String hotelName;
 	Floor floor;
-
+	
+	Hotel(int hotelId,String hotelName,Floor floor){
+		this.hotelId=hotelId;
+		this.hotelName=hotelName;
+		this.floor=floor;
+	
+	}
 
 public void getHotelDetails(){
 	System.out.println("The hotel details are-------");

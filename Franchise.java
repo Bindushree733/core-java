@@ -1,19 +1,30 @@
-class Franchise{
+class Franchise {
 
-	int franchiseId;
-	String franchiseName;
-	String teamOwner;
-	String country;
-	int drivers;
-	double teamBudget;
+    int franchiseId;
+    String franchiseName;
+    String teamOwner;
+    String country;
+    int drivers;
+    double teamBudget;
 
-	public void getFranchiseDetails(){
+    Franchise(int franchiseId, String franchiseName, String teamOwner,
+              String country, int drivers, double teamBudget) {
 
-		System.out.println("The franchise id is "+this.franchiseId);
-		System.out.println("The franchise name is "+this.franchiseName);
-		System.out.println("The team owner is "+this.teamOwner);
-		System.out.println("The country is "+this.country);
-		System.out.println("The number of drivers is "+this.drivers);
-		System.out.println("The team budget is "+this.teamBudget);
-	}
+        this.franchiseId = franchiseId;
+        this.franchiseName = franchiseName;
+        this.teamOwner = teamOwner;
+        this.country = country;
+        this.drivers = drivers;
+        this.teamBudget = teamBudget;
+    }
+
+    public void getFranchiseDetails() {
+
+        System.out.println("The franchise id is " + franchiseId);
+        System.out.println("The franchise name is " + franchiseName);
+        System.out.println("The team owner is " + teamOwner);
+        System.out.println("The country is " + country);
+        System.out.println("The number of drivers is " + drivers);
+        System.out.println("The team budget is " + teamBudget);
+    }
 }

@@ -1,29 +1,45 @@
-class Museum{
+class Museum {
 
-	int museumId;
-	String museumName;
-	String location;
-	int establishedYear;
-	String founder;
-	int totalArtifacts;
-	double entryFee;
-	int rating;
+    int museumId;
+    String museumName;
+    String location;
+    int establishedYear;
+    String founder;
+    int totalArtifacts;
+    double entryFee;
+    int rating;
 
-	Diamond diamond;
+    Diamond diamond;
 
-	public void getDiamondDetails(){
+    Museum(int museumId, String museumName, String location,
+           int establishedYear, String founder,
+           int totalArtifacts, double entryFee,
+           int rating, Diamond diamond) {
 
-		System.out.println("Museum Id: "+this.museumId);
-		System.out.println("Museum Name: "+this.museumName);
-		System.out.println("Location: "+this.location);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Founder: "+this.founder);
-		System.out.println("Total Artifacts: "+this.totalArtifacts);
-		System.out.println("Entry Fee: "+this.entryFee);
-		System.out.println("Rating: "+this.rating);
+        this.museumId = museumId;
+        this.museumName = museumName;
+        this.location = location;
+        this.establishedYear = establishedYear;
+        this.founder = founder;
+        this.totalArtifacts = totalArtifacts;
+        this.entryFee = entryFee;
+        this.rating = rating;
+        this.diamond = diamond;
+    }
 
-		this.diamond.getDiamondDetails();
+    public void getDiamondDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("Museum Id: " + museumId);
+        System.out.println("Museum Name: " + museumName);
+        System.out.println("Location: " + location);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Founder: " + founder);
+        System.out.println("Total Artifacts: " + totalArtifacts);
+        System.out.println("Entry Fee: " + entryFee);
+        System.out.println("Rating: " + rating);
+
+        diamond.getDiamondDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

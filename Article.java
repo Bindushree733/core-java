@@ -1,23 +1,36 @@
-class Article{
+class Article {
 
-	int articleId;
-	String title;
-	String author;
-	String category;
-	int wordCount;
-	String publishDate;
-	String location;
-	boolean featured;
+    int articleId;
+    String title;
+    String author;
+    String category;
+    int wordCount;
+    String publishDate;
+    String location;
+    boolean featured;
 
-	public void getArticleDetails(){
+    Article(int articleId, String title, String author, String category,
+            int wordCount, String publishDate, String location, boolean featured) {
 
-		System.out.println("Article Id: "+this.articleId);
-		System.out.println("Title: "+this.title);
-		System.out.println("Author: "+this.author);
-		System.out.println("Category: "+this.category);
-		System.out.println("Word Count: "+this.wordCount);
-		System.out.println("Publish Date: "+this.publishDate);
-		System.out.println("Location: "+this.location);
-		System.out.println("Featured: "+this.featured);
-	}
+        this.articleId = articleId;
+        this.title = title;
+        this.author = author;
+        this.category = category;
+        this.wordCount = wordCount;
+        this.publishDate = publishDate;
+        this.location = location;
+        this.featured = featured;
+    }
+
+    public void getArticleDetails() {
+
+        System.out.println("Article Id: " + articleId);
+        System.out.println("Title: " + title);
+        System.out.println("Author: " + author);
+        System.out.println("Category: " + category);
+        System.out.println("Word Count: " + wordCount);
+        System.out.println("Publish Date: " + publishDate);
+        System.out.println("Location: " + location);
+        System.out.println("Featured: " + featured);
+    }
 }

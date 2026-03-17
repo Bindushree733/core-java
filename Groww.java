@@ -1,29 +1,45 @@
-class Groww{
+class Groww {
 
-	int growwId;
-	String platformName;
-	String founder;
-	String headquarters;
-	int establishedYear;
-	int totalUsers;
-	double revenue;
-	int rating;
+    int growwId;
+    String platformName;
+    String founder;
+    String headquarters;
+    int establishedYear;
+    int totalUsers;
+    double revenue;
+    int rating;
 
-	Stock stock;
+    Stock stock;
 
-	public void getStockDetails(){
+    Groww(int growwId, String platformName, String founder,
+          String headquarters, int establishedYear,
+          int totalUsers, double revenue,
+          int rating, Stock stock) {
 
-		System.out.println("Groww Id: "+this.growwId);
-		System.out.println("Platform Name: "+this.platformName);
-		System.out.println("Founder: "+this.founder);
-		System.out.println("Headquarters: "+this.headquarters);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Total Users: "+this.totalUsers);
-		System.out.println("Revenue: "+this.revenue);
-		System.out.println("Rating: "+this.rating);
+        this.growwId = growwId;
+        this.platformName = platformName;
+        this.founder = founder;
+        this.headquarters = headquarters;
+        this.establishedYear = establishedYear;
+        this.totalUsers = totalUsers;
+        this.revenue = revenue;
+        this.rating = rating;
+        this.stock = stock;
+    }
 
-		this.stock.getStockDetails();
+    public void getStockDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("Groww Id: " + growwId);
+        System.out.println("Platform Name: " + platformName);
+        System.out.println("Founder: " + founder);
+        System.out.println("Headquarters: " + headquarters);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Total Users: " + totalUsers);
+        System.out.println("Revenue: " + revenue);
+        System.out.println("Rating: " + rating);
+
+        stock.getStockDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

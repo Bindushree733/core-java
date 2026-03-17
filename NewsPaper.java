@@ -1,29 +1,44 @@
-class NewsPaper{
+class NewsPaper {
 
-	int newsPaperId;
-	String newsPaperName;
-	String language;
-	String editor;
-	int establishedYear;
-	String headquarters;
-	int circulation;
-	int rating;
+    int newsPaperId;
+    String newsPaperName;
+    String language;
+    String editor;
+    int establishedYear;
+    String headquarters;
+    int circulation;
+    int rating;
 
-	Article article;
+    Article article;
 
-	public void getArticleDetails(){
+    NewsPaper(int newsPaperId, String newsPaperName, String language,
+              String editor, int establishedYear, String headquarters,
+              int circulation, int rating, Article article) {
 
-		System.out.println("NewsPaper Id: "+this.newsPaperId);
-		System.out.println("NewsPaper Name: "+this.newsPaperName);
-		System.out.println("Language: "+this.language);
-		System.out.println("Editor: "+this.editor);
-		System.out.println("Established Year: "+this.establishedYear);
-		System.out.println("Headquarters: "+this.headquarters);
-		System.out.println("Circulation: "+this.circulation);
-		System.out.println("Rating: "+this.rating);
+        this.newsPaperId = newsPaperId;
+        this.newsPaperName = newsPaperName;
+        this.language = language;
+        this.editor = editor;
+        this.establishedYear = establishedYear;
+        this.headquarters = headquarters;
+        this.circulation = circulation;
+        this.rating = rating;
+        this.article = article;
+    }
 
-		this.article.getArticleDetails();
+    public void getArticleDetails() {
 
-		System.out.println("------------------------------------");
-	}
+        System.out.println("NewsPaper Id: " + newsPaperId);
+        System.out.println("NewsPaper Name: " + newsPaperName);
+        System.out.println("Language: " + language);
+        System.out.println("Editor: " + editor);
+        System.out.println("Established Year: " + establishedYear);
+        System.out.println("Headquarters: " + headquarters);
+        System.out.println("Circulation: " + circulation);
+        System.out.println("Rating: " + rating);
+
+        article.getArticleDetails();
+
+        System.out.println("------------------------------------");
+    }
 }

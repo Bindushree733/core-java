@@ -1,29 +1,44 @@
-class Wonderla{
+class Wonderla {
 
-	int wonderlaId;
-	String parkName;
-	String location;
-	int totalRides;
-	String owner;
-	String openingYear;
-	double ticketPrice;
-	int rating;
+    int wonderlaId;
+    String parkName;
+    String location;
+    int totalRides;
+    String owner;
+    String openingYear;
+    double ticketPrice;
+    int rating;
 
-	LazyPool lazyPool;
+    LazyPool lazyPool;
 
-	public void getLazyPoolDetails(){
+    Wonderla(int wonderlaId, String parkName, String location,
+             int totalRides, String owner, String openingYear,
+             double ticketPrice, int rating, LazyPool lazyPool) {
 
-		System.out.println("Wonderla Id: "+this.wonderlaId);
-		System.out.println("Park Name: "+this.parkName);
-		System.out.println("Location: "+this.location);
-		System.out.println("Total Rides: "+this.totalRides);
-		System.out.println("Owner: "+this.owner);
-		System.out.println("Opening Year: "+this.openingYear);
-		System.out.println("Ticket Price: "+this.ticketPrice);
-		System.out.println("Rating: "+this.rating);
+        this.wonderlaId = wonderlaId;
+        this.parkName = parkName;
+        this.location = location;
+        this.totalRides = totalRides;
+        this.owner = owner;
+        this.openingYear = openingYear;
+        this.ticketPrice = ticketPrice;
+        this.rating = rating;
+        this.lazyPool = lazyPool;
+    }
 
-		this.lazyPool.getLazyPoolDetails();
+    public void getLazyPoolDetails() {
 
-		System.out.println("--------------------------------------");
-	}
+        System.out.println("Wonderla Id: " + wonderlaId);
+        System.out.println("Park Name: " + parkName);
+        System.out.println("Location: " + location);
+        System.out.println("Total Rides: " + totalRides);
+        System.out.println("Owner: " + owner);
+        System.out.println("Opening Year: " + openingYear);
+        System.out.println("Ticket Price: " + ticketPrice);
+        System.out.println("Rating: " + rating);
+
+        lazyPool.getLazyPoolDetails();
+
+        System.out.println("--------------------------------------");
+    }
 }

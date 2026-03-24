@@ -1,0 +1,2 @@
+class HeroCycle extends Cycle {
+}

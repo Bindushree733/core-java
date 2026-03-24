@@ -1,0 +1,2 @@
+class AsianPaint extends Paint {
+}

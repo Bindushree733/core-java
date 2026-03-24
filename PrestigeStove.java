@@ -1,0 +1,2 @@
+class PrestigeStove extends Stove {
+}

@@ -1,0 +1,2 @@
+class LenovoTablet extends Tablet {
+}

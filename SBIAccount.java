@@ -1,0 +1,2 @@
+class SBIAccount extends Bank {
+}

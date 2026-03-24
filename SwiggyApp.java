@@ -1,0 +1,2 @@
+class SwiggyApp extends App {
+}

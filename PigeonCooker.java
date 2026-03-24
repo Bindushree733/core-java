@@ -1,0 +1,2 @@
+class PigeonCooker extends Cooker {
+}

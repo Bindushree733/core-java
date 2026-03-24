@@ -1,0 +1,2 @@
+class BoatEarphones extends Earphones {
+}

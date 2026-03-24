@@ -1,0 +1,2 @@
+class SonyTV extends TV {
+}

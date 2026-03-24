@@ -1,0 +1,2 @@
+class BritanniaBiscuit extends Biscuit {
+}

@@ -1,2 +1,0 @@
-class ClassmateNotebook extends Notebook {
-}

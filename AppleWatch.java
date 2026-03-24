@@ -1,2 +1,0 @@
-class AppleWatch extends SmartWatch {
-}

@@ -1,2 +1,0 @@
-class HondaBike extends Bike {
-}

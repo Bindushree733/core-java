@@ -1,2 +1,0 @@
-class TataCar extends Car {
-}

@@ -1,2 +1,0 @@
-class DellLaptop extends Laptop {
-}

@@ -1,2 +1,0 @@
-class ICICICreditCard extends CreditCard {
-}

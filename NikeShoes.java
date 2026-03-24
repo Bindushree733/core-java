@@ -1,2 +1,0 @@
-class NikeShoes extends Shoes {
-}

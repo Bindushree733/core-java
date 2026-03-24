@@ -1,2 +1,0 @@
-class AmazonWebsite extends Website {
-}

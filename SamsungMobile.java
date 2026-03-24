@@ -1,2 +1,0 @@
-class SamsungMobile extends Mobile {
-}

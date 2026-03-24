@@ -1,2 +1,0 @@
-class DominoPizza extends Pizza {
-}

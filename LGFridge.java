@@ -1,2 +1,0 @@
-class LGFridge extends Refrigerator {
-}

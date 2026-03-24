@@ -1,2 +1,0 @@
-class HPPrinter extends Printer {
-}
